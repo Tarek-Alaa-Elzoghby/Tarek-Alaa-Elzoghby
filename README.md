@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**Tarek-Alaa-Elzoghby/Tarek-Alaa-Elzoghby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Tarek
 
-Here are some ideas to get you started:
+I'm developing as a software engineer through independent projects and practical technical experiments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building useful software, understanding how applications and web technologies work, and documenting the decisions, tests, and lessons behind my work.
+
+## Current Focus
+
+- Python and software engineering fundamentals
+- Web development and application behavior
+- Writing maintainable code and testing software
+- Building and documenting independent projects
+
+## How I Work
+
+I prefer understanding a problem, researching possible approaches, implementing independently, testing the result, and documenting important decisions and limitations.

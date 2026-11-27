@@ -14,4 +14,4 @@ I'm interested in building useful software, understanding how applications and w
 
 ## How I Work
 
-I prefer understanding a problem, researching possible approaches, implementing independently, testing the result, and documenting important decisions and limitations.
+prefer to understand a problem, research possible approaches, implement a solution, test the result, and document important decisions and limitations.
